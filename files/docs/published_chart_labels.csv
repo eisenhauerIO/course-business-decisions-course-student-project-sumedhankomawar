@@ -1,0 +1,93 @@
+chart,item,group,published_percent,source,precision,audit
+1,0,BNPL users,12,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,0,Nonusers,40,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,1,BNPL users,15,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,1,Nonusers,19,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,2,BNPL users,11,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,2,Nonusers,12,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,3,BNPL users,12,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,3,Nonusers,10,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,4,BNPL users,12,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,4,Nonusers,7,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,5,BNPL users,11,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,5,Nonusers,5,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,6,BNPL users,9,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,6,Nonusers,3,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,7,BNPL users,7,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,7,Nonusers,2,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,8,BNPL users,5,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,8,Nonusers,1,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,9,BNPL users,3,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,9,Nonusers,0,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,10,BNPL users,1,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,10,Nonusers,0,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,11,BNPL users,0,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+1,11,Nonusers,0,"Hayashi and Routh (2025), Chart 1, PDF page 10",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,cannot_cover_3months,BNPL users,51,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,cannot_cover_3months,Nonusers,28,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,cannot_cover_400,BNPL users,45,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,cannot_cover_400,Nonusers,26,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,skipped_medical_care,BNPL users,44,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,skipped_medical_care,Nonusers,24,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,credit_card_balance,BNPL users,36,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,credit_card_balance,Nonusers,16,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,medical_debt,BNPL users,32,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,medical_debt,Nonusers,14,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,denied_or_less_credit,BNPL users,31,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,denied_or_less_credit,Nonusers,8,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,spending_exceeded_income,BNPL users,30,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,spending_exceeded_income,Nonusers,18,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,government_assistance,BNPL users,28,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,government_assistance,Nonusers,16,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,overdraft_fee,BNPL users,28,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,overdraft_fee,Nonusers,8,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,unpaid_bills,BNPL users,25,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,unpaid_bills,Nonusers,14,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,alternative_credit,BNPL users,17,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+2,alternative_credit,Nonusers,4,"Hayashi and Routh (2025), Chart 2, PDF page 11",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,0,Late payment,4,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,0,No late payment,14,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,1,Late payment,4,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,1,No late payment,17,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,2,Late payment,4,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,2,No late payment,13,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,3,Late payment,8,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,3,No late payment,13,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,4,Late payment,12,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,4,No late payment,13,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,5,Late payment,13,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,5,No late payment,11,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,6,Late payment,16,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,6,No late payment,8,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,7,Late payment,15,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,7,No late payment,5,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,8,Late payment,8,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,8,No late payment,4,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,9,Late payment,11,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,9,No late payment,1,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,10,Late payment,3,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,10,No late payment,0,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,11,Late payment,2,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+3,11,No late payment,0,"Hayashi and Routh (2025), Chart 3, PDF page 12",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,cannot_cover_3months,Late payment,73,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,cannot_cover_3months,No late payment,45,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,cannot_cover_400,Late payment,67,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,cannot_cover_400,No late payment,41,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,skipped_medical_care,Late payment,61,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,skipped_medical_care,No late payment,40,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,denied_or_less_credit,Late payment,54,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,denied_or_less_credit,No late payment,26,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,unpaid_bills,Late payment,53,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,unpaid_bills,No late payment,19,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,spending_exceeded_income,Late payment,49,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,spending_exceeded_income,No late payment,25,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,government_assistance,Late payment,47,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,government_assistance,No late payment,24,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,overdraft_fee,Late payment,44,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,overdraft_fee,No late payment,25,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,medical_debt,Late payment,40,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,medical_debt,No late payment,30,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,alternative_credit,Late payment,39,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,alternative_credit,No late payment,11,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,credit_card_balance,Late payment,35,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
+4,credit_card_balance,No late payment,37,"Hayashi and Routh (2025), Chart 4, PDF page 14",Integer percentage printed on chart,Manually transcribed and visually checked from official PDF image on 2026-11-10
