@@ -7,7 +7,6 @@ an open notebook. Native prose remains readable with all outputs cleared.
 import base64
 from pathlib import Path
 import re
-from urllib.parse import quote
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -200,6 +199,21 @@ display(income_test.round(3))""",
 }
 
 
+def stable_anchor(title):
+    """Return a simple anchor that works in GitHub and Jupyter previews."""
+    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+    return f"section-{slug}"
+
+
+def add_anchor(part):
+    """Place an explicit navigation target directly before a section heading."""
+    header, separator, remainder = part.partition("\n")
+    title = header.lstrip("# ").strip()
+    anchor = stable_anchor(title)
+    body = f"{header}{separator}{remainder}"
+    return f'<a id="{anchor}" name="{anchor}"></a>\n\n{body}'
+
+
 def build_notebook(root=ROOT):
     report = (root / ".generated/research_report.md").read_text()
     report = report.replace("(../../README.md)", "(README.md)")
@@ -213,9 +227,7 @@ def build_notebook(root=ROOT):
         header = part.splitlines()[0]
         level = len(header) - len(header.lstrip("#"))
         title = header[level + 1 :]
-        # Jupyter/nbconvert preserves punctuation and replaces spaces with
-        # hyphens when assigning IDs to Markdown headings.
-        anchor = quote(title.replace(" ", "-"), safe="-._~")
+        anchor = stable_anchor(title)
         toc.append(f"{'  ' * (level - 2)}- [{title}](#{anchor})")
     cells.append(nbformat.v4.new_markdown_cell("\n\n".join(toc)))
     cells.append(
@@ -224,12 +236,13 @@ def build_notebook(root=ROOT):
         )
     )
     # Keep the setup cell near the start while leaving the introduction readable first.
-    first_section = chunks[1].strip()
+    first_section = add_anchor(chunks[1].strip())
     cells.append(nbformat.v4.new_markdown_cell(first_section))
     cells.append(nbformat.v4.new_code_cell(SETUP.strip()))
     for part in chunks[2:]:
         header = part.splitlines()[0]
         title = header.lstrip("# ").strip()
+        part = add_anchor(part.strip())
         # Figure outputs are embedded in the executed ipynb for portable viewing.
         pieces = re.split(r"(!\[[^\]]*\]\(\.\./[^/)]+\.(?:png|PNG)\))", part)
         for piece in pieces:

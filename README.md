@@ -6,9 +6,9 @@ The replication compares the financial constraints of BNPL users and nonusers. I
 
 ## Start here
 
-[Read the complete notebook online](https://nbviewer.org/github/eisenhauerIO/course-business-decisions-course-student-project-sumedhankomawar/blob/main/project.ipynb). It includes the report, code, tables, and embedded charts. A [rendered HTML version](https://raw.githack.com/eisenhauerIO/course-business-decisions-course-student-project-sumedhankomawar/main/files/analysis.html) is also available.
+[Open the complete project notebook](project.ipynb) and select **Preview** on GitHub. The notebook contains the report, code, tables, and seven embedded charts.
 
-The main submitted file is [project.ipynb](project.ipynb). The public survey data used by the notebook are included as [data/public2023.csv](data/public2023.csv).
+The public survey data used by the notebook are included as [data/public2023.csv](data/public2023.csv).
 
 The notebook follows the course template: introduction, literature review, theory, identification, empirical strategy, replication, extension, discussion, conclusion, and references. Supporting documentation is in `files/docs`, and the analysis code is in `auxiliary`.
 
