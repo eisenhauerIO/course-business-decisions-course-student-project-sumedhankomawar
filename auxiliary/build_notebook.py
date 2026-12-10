@@ -4,6 +4,7 @@ Run after the analysis pipeline. This is explicit: the pipeline never rewrites
 an open notebook. Native prose remains readable with all outputs cleared.
 """
 
+import base64
 from pathlib import Path
 import re
 import nbformat
@@ -241,11 +242,15 @@ def build_notebook(root=ROOT):
                     cells.append(
                         nbformat.v4.new_code_cell(FIGURE_CODE[image.group(1)].strip())
                     )
-                cells.append(
-                    nbformat.v4.new_markdown_cell(
-                        f"![{image.group(1)}](files/{image.group(2)})"
-                    )
+                image_name = Path(image.group(2)).name
+                image_data = base64.b64encode(
+                    (root / "files" / image_name).read_bytes()
+                ).decode("ascii")
+                figure_cell = nbformat.v4.new_markdown_cell(
+                    f"![{image.group(1)}](attachment:{image_name})"
                 )
+                figure_cell["attachments"] = {image_name: {"image/png": image_data}}
+                cells.append(figure_cell)
             elif piece.strip():
                 cells.append(nbformat.v4.new_markdown_cell(piece.strip()))
         if title in CODE:
