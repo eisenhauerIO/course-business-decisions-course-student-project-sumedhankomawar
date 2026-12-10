@@ -1,15 +1,13 @@
-# References and source provenance
+# References and data sources
 
 - Hayashi, Fumiko, and Aditi Routh. 2025. *Financial Constraints Among Buy Now, Pay Later Users*. Federal Reserve Bank of Kansas City, Economic Review 110(4). DOI: [10.18651/ER/v110n4HayashiRouth](https://doi.org/10.18651/ER/v110n4HayashiRouth). [Article](https://www.kansascityfed.org/research/economic-review/financial-constraints-among-buy-now-pay-later-users/). [PDF](https://www.kansascityfed.org/documents/10891/EconomicReviewV110N4HayashiRouth.pdf). Table 1 and Charts 1–4 are the replication targets. Author analysis code was not supplied.
-- Board of Governors of the Federal Reserve System. 2024. *Survey of Household Economics and Decisionmaking*, 2023 public-use dataset. [Dataset DOI](https://doi.org/10.17016/datasets.002); [download page](https://www.federalreserve.gov/consumerscommunities/shed_data.htm). Raw microdata remain local and ignored by Git.
+- Board of Governors of the Federal Reserve System. 2024. *Survey of Household Economics and Decisionmaking*, 2023 public-use dataset. [Dataset DOI](https://doi.org/10.17016/datasets.002); [download page](https://www.federalreserve.gov/consumerscommunities/shed_data.htm). The public CSV used in this project is included in `data/public2023.csv`.
 - Board of Governors of the Federal Reserve System. *Codebook for the 2023 SHED*. [PDF](https://www.federalreserve.gov/consumerscommunities/files/SHED_2023codebook.pdf). Includes cross-sectional/panel weight guidance and variable response labels.
 - Board of Governors of the Federal Reserve System. 2024. *Supplemental Appendixes to the Report on the Economic Well-Being of U.S. Households in 2023*, Appendix A. [Questionnaire](https://www.federalreserve.gov/publications/2024-supplemental-appendixes-report-economic-well-being-us-households-2023-appendix-a.htm). Source for question eligibility and display conditions.
 - Board of Governors of the Federal Reserve System. 2024. *Economic Well-Being of U.S. Households in 2023*. [Report](https://www.federalreserve.gov/publications/files/2023-report-economic-well-being-us-households-202405.pdf). Source for survey context and item nonresponse/imputation methods. [SHED FAQs](https://www.federalreserve.gov/consumerscommunities/shed-faqs.htm) explain `_iflag` usage.
 - statsmodels. *Weighted Generalized Linear Models*. [Documentation](https://www.statsmodels.org/stable/examples/notebooks/generated/glm_weights.html). Explains frequency versus variance weights; see methods for the separate respondent-level covariance used here.
 
-The official codebook, questionnaire, and paper links above provide the source material used for the variable audit.
-
-Annica Gehlen's 2019 Lindo et al. replication informed the notebook organization and the clear labeling of extensions. Its academic-probation results and regression-discontinuity design are unrelated to the BNPL analysis and are not empirical inputs.
+The official codebook, questionnaire, and paper links above provide the source material used to define the variables.
 
 
 ## Related research
@@ -26,4 +24,4 @@ Annica Gehlen's 2019 Lindo et al. replication informed the notebook organization
 - Di Maggio, Marco, Emily Williams, and Justin Katz. 2022. *Buy Now, Pay Later Credit: User Characteristics and Effects on Spending Patterns*. NBER Working Paper 30508. [Paper](https://www.nber.org/papers/w30508).
 - Board of Governors of the Federal Reserve System. 2026. *Consumer & Community Context: Buy Now, Pay Later*. [Article](https://www.federalreserve.gov/publications/2026-august-consumer-community-context.htm).
 
-These sources support the literature review. Their data and research questions differ from the present within-user late-payment analysis. No restricted credit-bureau data are claimed to be available in this repository.
+These sources support the literature review. Their data and research questions differ from my late-payment analysis.

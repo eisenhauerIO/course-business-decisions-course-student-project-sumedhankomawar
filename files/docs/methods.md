@@ -39,9 +39,6 @@ The weighted linear probability check uses the identical primary sample and cont
 
 The probability contrast compares index two versus six, standardized over the observed weighted covariate distribution. For each score, the gradient is the weighted average of `p_i(1-p_i)x_i`. The contrast gradient is the difference of these gradients; its covariance is evaluated jointly. A numerical derivative validates this calculation. These intervals condition on the covariate distribution and do not establish causality.
 
-Native notebook prose is built explicitly from the report via `python -m auxiliary.build_notebook`. It is not stored as generated Markdown output. The analysis pipeline does not overwrite the notebook; rebuild it after changing analysis definitions or input data.
-
-
 ## Nested curvature diagnostic
 
 A quadratic-index logit adds `I(constraint_index ** 2)` to the primary formula, holding the sample and controls fixed. A one-parameter Wald statistic tests a zero quadratic coefficient using the same respondent-sandwich covariance. This tests a specific nested departure, not every possible nonlinearity. The primary specification is retained; the diagnostic is not a p-value-based model-selection procedure. Standardized two-versus-six contrasts are recalculated from each design matrix, so the squared term changes along with the count. Full coefficients, diagnostics, curves, and contrasts are recreated under `.generated/models/`.

@@ -285,8 +285,6 @@ For that reason, the charts are descriptive. The regression in Section 7 compare
 
 The direction of cause is also unclear. Financial hardship may lead people to use BNPL, while BNPL payments may add pressure to a tight budget. Both may be caused by the same income shock. The results should therefore be read as associations.
 
-This differs from the regression-discontinuity design in the course example. That method needs a treatment cutoff. There is no similar cutoff in these BNPL data, so copying that estimator would not be appropriate.
-
 ## 5. Empirical Strategy
 
 The replication uses the survey weight supplied in the 2023 SHED. For each group, a weighted percentage is

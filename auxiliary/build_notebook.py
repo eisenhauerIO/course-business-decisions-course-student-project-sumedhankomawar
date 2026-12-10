@@ -216,11 +216,6 @@ def build_notebook(root=ROOT):
         # so a plain contents list is more reliable in its Preview tab.
         toc.append(f"{'  ' * (level - 2)}- {title}")
     cells.append(nbformat.v4.new_markdown_cell("\n\n".join(toc)))
-    cells.append(
-        nbformat.v4.new_markdown_cell(
-            "**How to read and run this notebook.** The research text and summary tables remain visible without execution. The saved figures and calculation outputs show the verified run. Run the code cells from top to bottom to recreate the results from the raw data."
-        )
-    )
     # Keep the setup cell near the start while leaving the introduction readable first.
     first_section = chunks[1].strip()
     cells.append(nbformat.v4.new_markdown_cell(first_section))
