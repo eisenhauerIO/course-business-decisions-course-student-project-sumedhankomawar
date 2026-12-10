@@ -1,31 +1,12 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Jupyter Notebook
+data/*
+!data/.gitkeep
+!data/public2023.csv
 .ipynb_checkpoints/
-
-# pytest
-.pytest_cache/
-
-# Environment
-.env
+__pycache__/
 .venv/
-env/
-venv/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS
 .DS_Store
-Thumbs.db
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+.pytest_cache/
+anaconda_projects/
+files/.mplconfig/
+.ruff_cache/
+.generated/

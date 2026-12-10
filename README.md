@@ -1,10 +1,29 @@
-[![Run Notebook](https://github.com/eisenhauerIO/projects-businss-decisions/actions/workflows/run-notebook.yml/badge.svg)](https://github.com/eisenhauerIO/projects-businss-decisions/actions/workflows/run-notebook.yml)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+# Buy Now, Pay Later and Consumer Financial Vulnerability
 
-## Project Example
+This is my ECON 481 project. I replicate the main findings of Hayashi and Routh (2025), *Financial Constraints Among Buy Now, Pay Later Users*, using the public 2023 Survey of Household Economics and Decisionmaking (SHED).
 
-The notebook project.ipynb contains an example project by [Annica Gehlen](https://github.com/amageh) from the 2019 iteration of the [OSE data science](https://github.com/OpenSourceEconomics/ose-course-data-science) class at Bonn University. It replicates the results from the following paper:
+## Project notebook
 
-* Lindo, J. M., Sanders, N. J., & Oreopoulos, P. (2010). [Ability, Gender, and Performance Standards: Evidence from Academic Probation](https://www.aeaweb.org/articles?id=10.1257/app.2.2.95). *American Economic Journal: Applied Economics*, 2(2), 95-117.
+[Open `project.ipynb`](project.ipynb) and select **Preview** on GitHub. This is the main project file. It contains my written analysis, Python code, tables, saved results, and seven charts.
 
-Lindo et al. (2010) examine the effects of academic probation on student outcomes using a regression discontinuity design. The analysis is based on data from a large Canadian university and evaluates whether academic probation is successful in improving the performance of low scoring students. Consistent with a model of performance standards, the authors find that being placed on probation in the first year of university induces some students to drop out of school while it improves the grades of students who continue their studies. In a more general sense, academic probation can offer insights into how agents respond to negative incentives and the threat of punishment in a real-world context.
+## Research question
+
+I compare the financial constraints of BNPL users and nonusers. I also compare BNPL users who reported a late payment with those who did not. My extension studies whether having more financial constraints is related to a higher chance of late payment after accounting for age, income, and education.
+
+## Data
+
+The public 2023 SHED data used in the project are included in [`data/public2023.csv`](data/public2023.csv). The variable definitions come from the official SHED questionnaire and codebook.
+
+## Main results
+
+I reproduce the four main charts from Hayashi and Routh. BNPL users report more financial constraints than nonusers. Among BNPL users, people who report a late payment also report more constraints than those who do not. The relationship remains after accounting for age, income, and education.
+
+These results describe relationships in the survey data. They do not prove that BNPL causes financial hardship.
+
+## Repository guide
+
+- `project.ipynb`: complete project and main submission
+- `data`: public SHED data
+- `auxiliary`: Python analysis code
+- `files`: charts and supporting documentation
+- `tests`: checks for the analysis

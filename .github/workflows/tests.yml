@@ -1,0 +1,25 @@
+name: Project checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -m ruff check auxiliary tests
+      - run: python -m ruff format --check auxiliary tests
+      - run: python -m auxiliary.download_data
+      - run: python -m auxiliary.run_analysis
+      - run: python -m auxiliary.build_notebook
+      - run: python -m pytest --nbmake project.ipynb tests --nbmake-timeout=300
