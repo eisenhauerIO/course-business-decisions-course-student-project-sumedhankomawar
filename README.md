@@ -6,7 +6,9 @@ The replication compares the financial constraints of BNPL users and nonusers. I
 
 ## Start here
 
-[project.ipynb](project.ipynb) is the main project file. It contains the written report, code, charts, tables, and results. [files/analysis.html](files/analysis.html) is the same project in a browser-readable format.
+[Read the rendered notebook online](https://nbviewer.org/github/eisenhauerIO/course-business-decisions-course-student-project-sumedhankomawar/blob/main/project.ipynb). This view shows the written report, code, charts, tables, results, and working links.
+
+The submitted notebook is [project.ipynb](project.ipynb). The standalone version is `files/analysis.html`. GitHub displays HTML files as source code, so download that file and open it in a web browser instead of reading it on GitHub.
 
 The data are publicly available from the Federal Reserve. They are not uploaded to GitHub. To download and check the data, run `python -m auxiliary.download_data` from the project folder. The file is saved locally as `data/public2023.csv`.
 
