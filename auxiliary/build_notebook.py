@@ -7,6 +7,7 @@ an open notebook. Native prose remains readable with all outputs cleared.
 import base64
 from pathlib import Path
 import re
+from urllib.parse import quote
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -212,7 +213,9 @@ def build_notebook(root=ROOT):
         header = part.splitlines()[0]
         level = len(header) - len(header.lstrip("#"))
         title = header[level + 1 :]
-        anchor = re.sub("[^a-z0-9]+", "-", title.lower()).strip("-")
+        # Jupyter/nbconvert preserves punctuation and replaces spaces with
+        # hyphens when assigning IDs to Markdown headings.
+        anchor = quote(title.replace(" ", "-"), safe="-._~")
         toc.append(f"{'  ' * (level - 2)}- [{title}](#{anchor})")
     cells.append(nbformat.v4.new_markdown_cell("\n\n".join(toc)))
     cells.append(
@@ -222,17 +225,11 @@ def build_notebook(root=ROOT):
     )
     # Keep the setup cell near the start while leaving the introduction readable first.
     first_section = chunks[1].strip()
-    first_title = first_section.splitlines()[0].lstrip("# ").strip()
-    first_anchor = re.sub("[^a-z0-9]+", "-", first_title.lower()).strip("-")
-    cells.append(
-        nbformat.v4.new_markdown_cell(f'<a id="{first_anchor}"></a>\n\n{first_section}')
-    )
+    cells.append(nbformat.v4.new_markdown_cell(first_section))
     cells.append(nbformat.v4.new_code_cell(SETUP.strip()))
     for part in chunks[2:]:
         header = part.splitlines()[0]
         title = header.lstrip("# ").strip()
-        anchor = re.sub("[^a-z0-9]+", "-", title.lower()).strip("-")
-        part = f'<a id="{anchor}"></a>\n\n' + part
         # Figure outputs are embedded in the executed ipynb for portable viewing.
         pieces = re.split(r"(!\[[^\]]*\]\(\.\./[^/)]+\.(?:png|PNG)\))", part)
         for piece in pieces:

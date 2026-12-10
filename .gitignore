@@ -1,5 +1,6 @@
 data/*
 !data/.gitkeep
+!data/public2023.csv
 .ipynb_checkpoints/
 __pycache__/
 .venv/

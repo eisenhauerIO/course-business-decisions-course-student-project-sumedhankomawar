@@ -6,25 +6,11 @@ The replication compares the financial constraints of BNPL users and nonusers. I
 
 ## Start here
 
-[Read the rendered notebook online](https://nbviewer.org/github/eisenhauerIO/course-business-decisions-course-student-project-sumedhankomawar/blob/main/project.ipynb). This view shows the written report, code, charts, tables, results, and working links.
+[Read the complete notebook online](https://nbviewer.org/github/eisenhauerIO/course-business-decisions-course-student-project-sumedhankomawar/blob/main/project.ipynb). It includes the report, code, tables, and embedded charts. A [rendered HTML version](https://raw.githack.com/eisenhauerIO/course-business-decisions-course-student-project-sumedhankomawar/main/files/analysis.html) is also available.
 
-The submitted notebook is [project.ipynb](project.ipynb). The standalone version is `files/analysis.html`. GitHub displays HTML files as source code, so download that file and open it in a web browser instead of reading it on GitHub.
+The main submitted file is [project.ipynb](project.ipynb). The public survey data used by the notebook are included as [data/public2023.csv](data/public2023.csv).
 
-The data are publicly available from the Federal Reserve. They are not uploaded to GitHub. To download and check the data, run `python -m auxiliary.download_data` from the project folder. The file is saved locally as `data/public2023.csv`.
-
-## Project organization
-
-The notebook follows the organization of the course template: introduction, literature review, theory, identification, empirical strategy, replication, extension, discussion, conclusion, and references.
-
-The main folders have simple purposes:
-
-- `auxiliary` contains the Python code used to build the analysis.
-- `data` holds the public SHED data on the local computer.
-- `files` contains the charts, HTML report, and supporting documents.
-- `tests` contains checks for the data, calculations, and notebook.
-- `.github/workflows` runs the same checks on GitHub.
-
-Temporary folders such as `.pytest_cache`, `.ruff_cache`, and `__pycache__` are created when tests run. Git ignores them, and they are not part of the submitted project.
+The notebook follows the course template: introduction, literature review, theory, identification, empirical strategy, replication, extension, discussion, conclusion, and references. Supporting documentation is in `files/docs`, and the analysis code is in `auxiliary`.
 
 ## Main results
 
