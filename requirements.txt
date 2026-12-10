@@ -12,3 +12,4 @@ nbconvert>=7,<8
 pytest>=8,<9
 ruff==0.17.4
 nbmake>=1.5,<2
+pre-commit>=3.5,<5
