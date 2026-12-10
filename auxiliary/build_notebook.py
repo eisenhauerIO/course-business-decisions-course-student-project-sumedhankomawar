@@ -5,7 +5,6 @@ an open notebook. Native prose remains readable with all outputs cleared.
 """
 
 import base64
-from html import escape
 from pathlib import Path
 import re
 import nbformat
@@ -200,21 +199,6 @@ display(income_test.round(3))""",
 }
 
 
-def stable_anchor(title):
-    """Return a simple anchor that works in GitHub and Jupyter previews."""
-    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
-    return f"section-{slug}"
-
-
-def add_anchor(part):
-    """Place an explicit navigation target directly before a section heading."""
-    header, separator, remainder = part.partition("\n")
-    title = header.lstrip("# ").strip()
-    anchor = stable_anchor(title)
-    body = f"{header}{separator}{remainder}"
-    return f'<a id="{anchor}" name="{anchor}"></a>\n\n{body}'
-
-
 def build_notebook(root=ROOT):
     report = (root / ".generated/research_report.md").read_text()
     report = report.replace("(../../README.md)", "(README.md)")
@@ -228,12 +212,9 @@ def build_notebook(root=ROOT):
         header = part.splitlines()[0]
         level = len(header) - len(header.lstrip("#"))
         title = header[level + 1 :]
-        anchor = stable_anchor(title)
-        # GitHub displays notebooks inside an iframe with links targeted at the
-        # outer page. Override that target so section jumps remain in the
-        # notebook preview instead of reopening the repository page.
-        link = f'<a href="#{anchor}" target="_self">{escape(title)}</a>'
-        toc.append(f"{'  ' * (level - 2)}- {link}")
+        # GitHub rewrites fragment-only notebook links to the repository page,
+        # so a plain contents list is more reliable in its Preview tab.
+        toc.append(f"{'  ' * (level - 2)}- {title}")
     cells.append(nbformat.v4.new_markdown_cell("\n\n".join(toc)))
     cells.append(
         nbformat.v4.new_markdown_cell(
@@ -241,13 +222,12 @@ def build_notebook(root=ROOT):
         )
     )
     # Keep the setup cell near the start while leaving the introduction readable first.
-    first_section = add_anchor(chunks[1].strip())
+    first_section = chunks[1].strip()
     cells.append(nbformat.v4.new_markdown_cell(first_section))
     cells.append(nbformat.v4.new_code_cell(SETUP.strip()))
     for part in chunks[2:]:
         header = part.splitlines()[0]
         title = header.lstrip("# ").strip()
-        part = add_anchor(part.strip())
         # Figure outputs are embedded in the executed ipynb for portable viewing.
         pieces = re.split(r"(!\[[^\]]*\]\(\.\./[^/)]+\.(?:png|PNG)\))", part)
         for piece in pieces:
