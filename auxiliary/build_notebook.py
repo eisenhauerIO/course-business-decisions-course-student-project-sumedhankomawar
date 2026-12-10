@@ -5,6 +5,7 @@ an open notebook. Native prose remains readable with all outputs cleared.
 """
 
 import base64
+from html import escape
 from pathlib import Path
 import re
 import nbformat
@@ -228,7 +229,11 @@ def build_notebook(root=ROOT):
         level = len(header) - len(header.lstrip("#"))
         title = header[level + 1 :]
         anchor = stable_anchor(title)
-        toc.append(f"{'  ' * (level - 2)}- [{title}](#{anchor})")
+        # GitHub displays notebooks inside an iframe with links targeted at the
+        # outer page. Override that target so section jumps remain in the
+        # notebook preview instead of reopening the repository page.
+        link = f'<a href="#{anchor}" target="_self">{escape(title)}</a>'
+        toc.append(f"{'  ' * (level - 2)}- {link}")
     cells.append(nbformat.v4.new_markdown_cell("\n\n".join(toc)))
     cells.append(
         nbformat.v4.new_markdown_cell(
